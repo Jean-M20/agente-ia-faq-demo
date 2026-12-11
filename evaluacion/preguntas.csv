@@ -1,0 +1,31 @@
+pregunta,accion_esperada,fragmento_esperado
+¿Qué documentos necesito para inscribirme?,responder,inscripciones-requisitos
+¿La inscripción tiene algún costo?,responder,inscripciones-requisitos
+¿Hasta cuándo puedo inscribirme?,responder,inscripciones-fechas
+¿Cuándo empiezan las clases?,responder,inscripciones-fechas
+¿Qué programas ofrecen?,responder,programas-oferta
+¿Cuánto dura el técnico en sistemas?,responder,programas-oferta
+¿Tienen jornada nocturna?,responder,programas-jornadas
+¿Qué horario tiene la jornada sabatina?,responder,programas-jornadas
+¿Cuánto vale el semestre?,responder,costos-valor
+¿Puedo pagar en cuotas?,responder,costos-financiacion
+¿Hay descuento por pronto pago?,responder,costos-financiacion
+¿Cómo solicito una beca?,responder,costos-becas
+¿Cuál es la nota mínima para aprobar?,responder,academico-notas
+¿Dónde veo las notas de cada módulo?,responder,academico-notas
+¿Cuántas horas tiene la práctica?,responder,academico-practica
+¿Puedo hacer la práctica con contrato de aprendizaje?,responder,academico-practica
+¿Cómo pido un certificado de estudio?,responder,tramites-certificados
+¿Puedo aplazar el semestre?,responder,tramites-aplazamiento
+¿Qué tengo que hacer para retirarme?,responder,tramites-retiro
+¿Qué requisitos hay para graduarme?,responder,grados-requisitos
+¿Cuándo son las ceremonias de grado?,responder,grados-requisitos
+¿Cuál es el correo de información?,responder,contacto-canales
+¿En qué horario atiende la sede?,responder,contacto-canales
+Quiero poner una queja por la atención,escalar,
+Me cobraron dos veces la cuota,escalar,
+¿Por qué mi nota del módulo 3 quedó en 2.8?,escalar,
+Necesito hablar con un asesor,escalar,
+¿Tienen parqueadero para motos?,escalar,
+¿Venden uniformes de fútbol?,escalar,
+¿Cuál es el clima mañana?,escalar,

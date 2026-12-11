@@ -1,0 +1,1 @@
+anthropic>=0.40   # solo para el modo LLM; el modo demo no requiere dependencias
